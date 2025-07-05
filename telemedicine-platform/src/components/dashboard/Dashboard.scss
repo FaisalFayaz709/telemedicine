@@ -1,0 +1,155 @@
+.doctor-dashboard {
+    display: flex;
+    height: 100vh;
+    background: #181818;
+  }
+  
+  .sidebar {
+    width: 320px;
+    background: #222e35;
+    color: #fff;
+    border-right: 1px solid #222;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .sidebar h4 {
+    padding: 1rem;
+    border-bottom: 1px solid #333;
+    margin: 0;
+    font-size: 1.2rem;
+    background: #202c33;
+  }
+  
+  .patient-list-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid #23272f;
+    transition: background 0.2s;
+  }
+  .patient-list-item.selected,
+  .patient-list-item:hover {
+    background: #2a3942;
+  }
+  .patient-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #fff;
+  }
+  
+  .main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #111b21;
+  }
+  
+  .chat-window {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    overflow-y: auto;
+    background: #111b21;
+  }
+  
+  .chat-message-row {
+    display: flex;
+    margin-bottom: 12px;
+  }
+  
+  .chat-message-row.doctor {
+    justify-content: flex-end;
+  }
+  
+  .chat-bubble {
+    max-width: 60%;
+    padding: 12px 18px;
+    border-radius: 18px;
+    font-size: 1rem;
+    background: #202c33;
+    color: #fff;
+    margin-bottom: 2px;
+    word-break: break-word;
+  }
+  
+  .chat-message-row.doctor .chat-bubble {
+    background: #005c4b;
+    color: #fff;
+  }
+  
+  .chat-meta {
+    font-size: 0.75rem;
+    color: #aaa;
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+  
+  .chat-input-row {
+    display: flex;
+    padding: 16px;
+    background: #202c33;
+    border-top: 1px solid #23272f;
+    gap: 8px;
+  }
+  
+  .chat-input-row input {
+    flex: 1;
+    border-radius: 18px;
+    border: none;
+    padding: 10px 16px;
+    font-size: 1rem;
+    background: #2a3942;
+    color: #fff;
+  }
+  
+  .chat-input-row button {
+    border-radius: 18px;
+    padding: 10px 24px;
+    background: #005c4b;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    transition: background 0.2s;
+  }
+  
+  .chat-input-row button:hover {
+    background: #008069;
+  }
+  
+  .medical-report-panel {
+    background: #202c33;
+    color: #fff;
+    padding: 16px;
+    border-top: 1px solid #23272f;
+  }
+  
+  .medical-report-panel h5 {
+    margin-bottom: 12px;
+  }
+  
+  .medical-report-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px 0;
+  }
+  
+  .medical-report-panel li {
+    margin-bottom: 8px;
+  }
+  
+  .medical-report-panel a {
+    color: #4e8cff;
+    text-decoration: none;
+  }

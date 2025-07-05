@@ -1,0 +1,47 @@
+// Bootstrap
+@use "bootstrap/scss/bootstrap" as *;
+
+// Custom styles
+@use "_navbar";
+@use "_specialties";
+
+// Global styles
+body {
+  background-image: url('/Users/macbook/Desktop/FYP 4/telemedicine-platform/src/assets/backgroung.png');
+  background-size: cover;  /* This ensures the image covers the entire background */
+  background-position: center;  /* Centers the image in the body */
+  background-repeat: no-repeat;  /* Ensures the image does not repeat */
+  min-height: 100vh;  /* Ensures the background covers the full viewport height */
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+
+
+// Utility classes
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+// Home page specific styles
+.hero-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+
+.features-section {
+  .card {
+    transition: transform 0.3s ease;
+    &:hover {
+      transform: translateY(-5px);
+    }
+  }
+}
+
+.cta-section {
+  background-color: var(--bs-light);
+}

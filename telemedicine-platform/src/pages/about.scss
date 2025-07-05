@@ -1,0 +1,127 @@
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.about-intro {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 4rem;
+
+  .intro-text {
+    flex: 1;
+
+    h1 {
+      font-size: 2.5rem;
+      color: #2c3e50;
+      margin-bottom: 1rem;
+    }
+
+    .lead {
+      font-size: 1.2rem;
+      color: #34495e;
+      line-height: 1.6;
+    }
+  }
+
+  .intro-image {
+    flex: 1;
+    
+    img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  }
+}
+
+.about-mission {
+  margin-bottom: 4rem;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+
+  h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: #34495e;
+    line-height: 1.6;
+  }
+}
+
+.about-services {
+  margin-bottom: 4rem;
+
+  h2 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .service-card {
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    h3 {
+      color: #2c3e50;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: #34495e;
+      line-height: 1.6;
+    }
+  }
+}
+
+.about-footer {
+  margin-top: 4rem;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  text-align: center;
+
+  .footer-content {
+    p {
+      color: #34495e;
+      margin: 0.5rem 0;
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .about-intro {
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+
+    .intro-image {
+      order: -1;
+    }
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+} 
