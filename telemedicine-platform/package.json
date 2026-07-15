@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@tensorflow/tfjs": "^4.17.0",
-    "axios": "^1.6.7",
+    "axios": "^1.16.0",
     "bootstrap": "^5.3.5",
     "bootstrap-icons": "^1.13.1",
     "framer-motion": "^12.9.4",
@@ -20,7 +20,7 @@
     "react-dom": "^19.0.0",
     "react-icons": "^5.5.0",
     "react-leaflet": "^5.0.0",
-    "react-router-dom": "^7.5.3",
+    "react-router-dom": "^7.18.1",
     "react-toastify": "^11.0.5",
     "sass": "^1.87.0",
     "socket.io-client": "^4.7.4"
@@ -29,14 +29,14 @@
     "@eslint/js": "^9.22.0",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
-    "@vitejs/plugin-react": "^4.3.4",
+    "@vitejs/plugin-react": "^6.0.3",
     "autoprefixer": "^10.4.21",
     "eslint": "^9.22.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.19",
     "tailwindcss": "^4.1.5",
-    "vite": "^6.3.1"
+    "vite": "^8.1.4"
   }
 }
